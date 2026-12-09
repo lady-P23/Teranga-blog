@@ -1,6 +1,9 @@
 // TODO(P402) : Étape 4 puis 5.
 // Liste des articles chargés depuis l'API, avec recherche.
+
+
 export default function Articles() {
+  
   return <p className="discret">Articles : à construire (TODO P402).</p>;
 }
 
