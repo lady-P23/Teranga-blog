@@ -4,6 +4,8 @@ import{useState} from "react";
 import {articlesDeTest}from "../donnees-test.js"
 import ListeArticles from "../components/ListeArticles.jsx";
 import BarreRecherche from "../components/BarreRecherche";
+import ListeCommentaires from "../components/ListeCommentaires.jsx";
+import { articlesDeTest } from "../donnees-test.js";
 
 export default function Accueil() {
   const [favorisIds, setFavorisIds] = useState ([]);
